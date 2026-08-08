@@ -129,6 +129,10 @@ body {
   --card: #08bd42;
 }
 
+.meme-button--89 {
+  --card: #c74a00;
+}
+
 .meme-button:hover {
   filter: saturate(1.22) brightness(1.08);
 }
